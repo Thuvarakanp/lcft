@@ -1,0 +1,21 @@
+# LCFT - Local Cashflow Forecast Tool
+# Local-only dependencies. NO AI / cloud / API-token packages (REQ-13, REQ-37).
+# Install with:  pip install -r requirements.txt
+
+# UI (Application Option A in the SRS). 1.58+ supports Python 3.13/3.14
+# and the current width= API used in app.py.
+streamlit>=1.58
+
+# Data processing. pandas 2.1+ provides Styler.map used in the forecast grid.
+pandas>=2.1
+openpyxl>=3.1            # .xlsx read/write
+python-dateutil>=2.8
+
+# Local fuzzy matching (REQ-9). Falls back to stdlib difflib if absent.
+rapidfuzz>=3.0
+
+# Text-based PDF parsing (REQ-1). Optional: app still runs without it.
+pdfplumber>=0.10
+
+# Testing (optional, dev only)
+pytest>=8.0

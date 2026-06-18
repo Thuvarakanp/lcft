@@ -1,0 +1,25 @@
+# LCFT - keep all financial data OFF version control (REQ-36, REQ-45).
+# The data folder holds uploads, the SQLite DB, exports and backups.
+/data/
+data/
+
+# Local app settings may contain a passcode hash and local paths.
+src/../data/settings.json
+
+# Node (package.json is only a task runner; there are no JS deps)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,24 @@
+# LCFT - Streamlit config. Makes `streamlit run app.py` "just work" locally
+# with the SRS privacy defaults, even without command-line flags.
+
+[server]
+# Loopback only - never expose the app to the network by default (REQ-41).
+address = "127.0.0.1"
+port = 8501
+# Headless skips the interactive first-run email prompt so launch is non-blocking.
+headless = true
+
+[browser]
+# No usage statistics leave the machine (REQ-45).
+gatherUsageStats = false
+
+[theme]
+# Clean, finance-friendly light theme. System fonts only (no external fonts,
+# so the UI works fully offline - REQ-38).
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+font = "sans serif"
+baseRadius = "0.6rem"

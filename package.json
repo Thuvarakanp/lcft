@@ -1,0 +1,17 @@
+{
+  "name": "lcft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Cashflow Forecast Tool (LCFT) - fully local, no AI API tokens. Runs a Python/Streamlit web app.",
+  "scripts": {
+    "setup": "python -m pip install -r requirements.txt",
+    "seed": "python scripts/seed_mock.py",
+    "app": "python -m streamlit run app.py",
+    "start": "python -m pip install -q -r requirements.txt && python scripts/seed_mock.py && python -m streamlit run app.py",
+    "dev": "npm start",
+    "test": "python -m pytest -q"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
